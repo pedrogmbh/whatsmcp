@@ -1,0 +1,17 @@
+{
+  "name": "whatsmcp",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "wrangler dev",
+      "command": "bun run dev",
+      "description": "Local Cloudflare Worker. MCP endpoint at http://127.0.0.1:8787/mcp; GET /health is public."
+    }
+  ],
+  "ports": [
+    {
+      "name": "wrangler dev",
+      "port": 8787
+    }
+  ]
+}
